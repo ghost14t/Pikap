@@ -1,0 +1,24 @@
+# Python / Virtualenv
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller build artifacts (Releases üzerinden paylaşılır)
+build/
+dist/
+Pikap.exe
+Pikap_Downloader.exe
+*.manifest
+
+# Local user data & logs
+*.db
+*.db-wal
+*.db-shm
+*.log
+covers/
+library/
+.pytest_cache/
+.vscode/
+.idea/

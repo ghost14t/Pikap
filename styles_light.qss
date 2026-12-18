@@ -1,0 +1,277 @@
+/* ==========================================================================
+   Pikap - Apple Music Light Clean QSS Stylesheet
+   Ferah, Minimal ve Şık Açık Tema
+   ========================================================================== */
+
+QWidget {
+    font-family: "Segoe UI Variable Display", "Segoe UI", -apple-system, BlinkMacSystemFont, "Inter", sans-serif;
+    color: #1C1C1E;
+    font-size: 13px;
+    selection-background-color: #E5E5EA;
+    selection-color: #000000;
+}
+
+#centralWidget {
+    background-color: transparent;
+}
+
+QMainWindow {
+    background-color: #F5F5F7;
+}
+
+/* --------------------------------------------------------------------------
+   Sol Kenar Çubuğu (Sidebar)
+   -------------------------------------------------------------------------- */
+#sidebar {
+    background-color: #FFFFFF;
+    border-right: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+#sidebarLogoTitle {
+    font-size: 19px;
+    font-weight: 800;
+    color: #1C1C1E;
+    letter-spacing: -0.3px;
+}
+
+#sidebarSectionTitle {
+    font-size: 11px;
+    font-weight: 700;
+    color: #8E8E93;
+    letter-spacing: 0.8px;
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+/* Menü Butonları */
+QPushButton.sidebarNavBtn {
+    background-color: transparent;
+    color: #48484A;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    text-align: left;
+    padding-left: 10px;
+}
+
+QPushButton.sidebarNavBtn:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    color: #000000;
+}
+
+QPushButton.sidebarNavBtnActive {
+    background-color: rgba(0, 0, 0, 0.08);
+    color: #000000;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    padding-left: 10px;
+}
+
+/* Çalma Listesi Butonları */
+QPushButton.playlistNavBtn {
+    background-color: transparent;
+    color: #636366;
+    border: none;
+    border-radius: 6px;
+    font-size: 12.5px;
+    text-align: left;
+    padding-left: 8px;
+}
+
+QPushButton.playlistNavBtn:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+    color: #000000;
+}
+
+QPushButton.playlistNavBtnActive {
+    background-color: rgba(0, 0, 0, 0.08);
+    color: #000000;
+    font-weight: 600;
+    border-radius: 6px;
+    text-align: left;
+    padding-left: 8px;
+}
+
+/* --------------------------------------------------------------------------
+   Üst Çubuk & Arama
+   -------------------------------------------------------------------------- */
+#mainHeaderArea {
+    background-color: transparent;
+}
+
+#pageMainTitle {
+    font-size: 26px;
+    font-weight: 800;
+    color: #1C1C1E;
+}
+
+#pageSubtitle {
+    font-size: 13px;
+    color: #8E8E93;
+    font-weight: 500;
+}
+
+QLineEdit#modernSearchBox {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 20px;
+    color: #1C1C1E;
+    font-size: 13px;
+    padding-left: 36px;
+    padding-right: 12px;
+}
+
+QLineEdit#modernSearchBox:focus {
+    border-color: rgba(0, 0, 0, 0.35);
+    background-color: #FFFFFF;
+}
+
+QComboBox#modernSortCombo {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 20px;
+    color: #1C1C1E;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 0 16px 0 14px;
+}
+
+QComboBox#modernSortCombo:hover {
+    background-color: #F2F2F7;
+    border-color: rgba(0, 0, 0, 0.20);
+}
+
+QComboBox#modernSortCombo::drop-down {
+    subcontrol-origin: padding;
+    subcontrol-position: center right;
+    border: none;
+    background: transparent;
+    width: 26px;
+}
+
+QComboBox#modernSortCombo::down-arrow {
+    image: none;
+    width: 0;
+    height: 0;
+    border-left: 4px solid transparent;
+    border-right: 4px solid transparent;
+    border-top: 5px solid #636366;
+    margin-right: 10px;
+}
+
+/* --------------------------------------------------------------------------
+   Alt Çalar Çubuğu (Bottom Player Bar)
+   -------------------------------------------------------------------------- */
+#bottomPlayer, #bottomPlayerBar {
+    background-color: transparent;
+    border: none;
+}
+
+#trackTitle {
+    font-size: 14px;
+    font-weight: 700;
+    color: #1C1C1E;
+}
+
+#trackArtist {
+    font-size: 12px;
+    color: #8E8E93;
+}
+
+#timeLabel {
+    font-size: 11px;
+    color: #8E8E93;
+    font-variant-numeric: tabular-nums;
+}
+
+/* --------------------------------------------------------------------------
+   Şarkı Tablosu / Listesi
+   -------------------------------------------------------------------------- */
+QListView#trackTable {
+    background-color: transparent;
+    border: none;
+    outline: none;
+}
+
+QListView#trackTable::item {
+    border-radius: 8px;
+    padding: 0;
+    margin: 1px 0;
+    background-color: transparent;
+}
+
+QListView#trackTable::item:hover {
+    background-color: rgba(0, 0, 0, 0.04);
+}
+
+QListView#trackTable::item:selected {
+    background-color: rgba(0, 0, 0, 0.07);
+}
+
+#tableHeaderLabel {
+    font-size: 11px;
+    font-weight: 700;
+    color: #8E8E93;
+    letter-spacing: 0.6px;
+}
+
+/* --------------------------------------------------------------------------
+   Scrollbar & Menüler
+   -------------------------------------------------------------------------- */
+QScrollBar:vertical {
+    border: none;
+    background: transparent;
+    width: 6px;
+    margin: 2px 1px 2px 0px;
+}
+
+QScrollBar::handle:vertical {
+    background: transparent;
+    min-height: 28px;
+    border-radius: 3px;
+}
+
+QScrollBar[activeScroll="true"]::handle:vertical,
+QScrollBar:hover::handle:vertical {
+    background: rgba(0, 0, 0, 0.22);
+}
+
+QScrollBar::handle:vertical:hover,
+QScrollBar::handle:vertical:pressed {
+    background: rgba(0, 0, 0, 0.38);
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    border: none;
+    background: none;
+    height: 0px;
+}
+
+QMenu#contextMenu {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 10px;
+    padding: 6px 4px;
+}
+
+QMenu#contextMenu::item {
+    color: #1C1C1E;
+    font-size: 12.5px;
+    font-weight: 500;
+    padding: 6px 20px 6px 12px;
+    border-radius: 6px;
+}
+
+QMenu#contextMenu::item:selected {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+QMenu#contextMenu::separator {
+    height: 1px;
+    background: rgba(0, 0, 0, 0.08);
+    margin: 4px 6px;
+}

@@ -1,0 +1,8 @@
+PySide6>=6.6.0
+mutagen>=1.47.0
+winrt-runtime
+winrt-Windows.Media
+winrt-Windows.Media.Playback
+winrt-Windows.Storage
+winrt-Windows.Storage.Streams
+winrt-Windows.Foundation
