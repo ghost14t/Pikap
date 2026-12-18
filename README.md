@@ -12,6 +12,7 @@
     <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
     <img src="https://img.shields.io/badge/UI-PySide6%20%2F%20Qt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
     <img src="https://img.shields.io/badge/Tests-26%2F26%20Passing-10B981?style=for-the-badge" alt="Tests" />
+    <img src="https://img.shields.io/badge/License-GPLv3-FF4D5E?style=for-the-badge" alt="License GPLv3" />
   </p>
 </div>
 
@@ -37,7 +38,7 @@
     </td>
     <td align="center" width="50%">
       <img src="docs/screenshots/light_settings.png" alt="Açık Tema & Ayarlar" />
-      <br /><sub><b>Açık (Apple Music) Tema & Ayarlar</b> — Dinamik vurgu rengi, hareketli arka plan ve TR/EN dil</sub>
+      <br /><sub><b>Açık (Light) Tema & Ayarlar</b> — Dinamik vurgu rengi, hareketli arka plan ve TR/EN dil</sub>
     </td>
   </tr>
 </table>
@@ -48,8 +49,8 @@
 
 ### Hi-Fi Ses Motoru & Stüdyo DSP (`player.py` & `ambience_synth.py`)
 - **Çift Oynatıcı ile Gerçek Crossfade & Gapless:** 10 sn ön-tamponlu boşluksuz geçiş, `0–12 sn` gerçek üst üste binen crossfade, `30 ms` anti-pop başlatma ve `120 ms` yumuşak duraklat/devam et.
-- **Spotify Punch 3-Bant DSP & True-Peak Limiter:** 10-bant PreEQ, 3-bant multiband compressor (`20–220 Hz`, `220–3600 Hz`, `3.6–20 kHz`), `-2.0 dB` headroom, `alimiter` clipping koruması, Karaoke vokal kesici (`-10.5 dB`), Sessizlik Atlama ve Uzamsal Sanallaştırıcı.
-- **DJ Mix & Ton Stüdyosu:** Canlı Bas / Vokal / Tiz sürgüleri, hazır profiller (`Spotify Punch`, `Apple Hi-Fi`, `Club Bass`, `Gece Akustik`, `Vokal Odak`), Tempo (`0.75x – 1.35x`) ve BPM Akıllı Automix.
+- **3-Bant Stüdyo Punch DSP & True-Peak Limiter:** 10-bant PreEQ, 3-bant multiband compressor (`20–220 Hz`, `220–3600 Hz`, `3.6–20 kHz`), `-2.0 dB` headroom, `alimiter` clipping koruması, Karaoke vokal kesici (`-10.5 dB`), Sessizlik Atlama ve Uzamsal Sanallaştırıcı.
+- **DJ Mix & Ton Stüdyosu:** Canlı Bas / Vokal / Tiz sürgüleri, hazır ses profilleri, Tempo (`0.75x – 1.35x`) ve BPM Akıllı Automix.
 - **Sıfır Dosya Boyutlu PCM Ambiyans Sentezleyici:** Harici ses dosyası olmadan gerçek zamanlı **Analog Plak Çıtırtısı (Vinyl Crackle)** ve **Yumuşak Yağmur (Soft Rain)**.
 - **Şarkı Bazlı Intro/Outro Kırpma, A–B Döngüsü, Gizli Oturum, Cihaz Bazlı Otomatik EQ Profili, Soğuk Başlangıç Devamı (200 parça)** ve **Canlı Uyku Zamanlayıcısı (`+10 dk` / `×`)**.
 
@@ -62,7 +63,7 @@
 ### Modern Arayüz, Kitaplık & Lirikler (`ui/`)
 - **Koyu Grafit & Açık (Light) Tema:** Sistem teması desteği (`Auto`), kapaktan dinamik vurgu rengi, 0 ms açılış teması ve HiDPI / yenileme hızı optimizasyonu.
 - **Özelleştirilebilir Ana Sayfa:** 8 bölümün görünürlüğünü ve başlığını düzenleme, 4 adede kadar sabitlenmiş çalma listesi (2×2 otomatik kolaj kapak).
-- **Gelişmiş Kitaplık Araçları:** Spotify tarzı `EditDetailsDialog` (kapak kırpma, geri alma, mutagen UTF-8/CP1254 etiket yazma), Tek Tıkla Otomatik Etiket/Kapak Zenginleştirici, Doğal Dil Komutlu Arama (`"favorilerimi çal"`, `"90'lar"`, `"sakin rock"`), JSON & `.m3u8` yedekleme/geri yükleme.
+- **Gelişmiş Kitaplık Araçları:** Modern `EditDetailsDialog` (kapak kırpma, geri alma, mutagen UTF-8/CP1254 etiket yazma), Tek Tıkla Otomatik Etiket/Kapak Zenginleştirici, Doğal Dil Komutlu Arama (`"favorilerimi çal"`, `"90'lar"`, `"sakin rock"`), JSON & `.m3u8` yedekleme/geri yükleme.
 - **Enhanced LRC & Lirik Paylaşım Kartı:** Kelime bazlı `<mm:ss.xx>` karaoke, UTF-8 BOM + CP1254 Türkçe desteği, `±ms` senkron ayarı ve yüksek çözünürlüklü paylaşım görseli.
 
 ### Pikap Jam & Güvenli Wi-Fi Kumanda (`remote_server.py`)
@@ -102,5 +103,7 @@ pyinstaller --noconfirm Pikap.spec
 
 ---
 
-## Lisans
-Bu proje kişisel ve açık kaynak kullanım için geliştirilmiştir.
+## Lisans & Yasal Uyarı (Disclaimer)
+- **Lisans:** Bu proje [GNU General Public License v3.0 (GPL-3.0)](LICENSE) ile lisanslanmıştır. Üçüncü parti açık kaynak bileşenler (`PySide6` — LGPLv3, `mutagen` — GPLv2, `FFmpeg` — LGPL/GPL, `yt-dlp` — Unlicense) kendi lisans koşullarına tabidir.
+- **Telif & Kullanım Sorumluluğu:** Pikap, kişisel ve eğitim amaçlı geliştirilmiş kâr amacı gütmeyen bir yerel müzik çalar projesidir. İsteğe bağlı çevrim içi arama/indirme araçları yalnızca telifsiz, Creative Commons lisanslı veya kullanıcının yasal hakkına sahip olduğu içerikler için tasarlanmıştır; telifli içeriklerin izinsiz indirilmesinden kullanıcı sorumludur.
+- **Marka Bildirimi:** Bu proje Spotify AB, Apple Inc., Google LLC / YouTube veya Genius ile hiçbir şekilde bağlantılı değildir ve bu kuruluşlar tarafından desteklenmemektedir. Tüm marka adları ilgili sahiplerine aittir.

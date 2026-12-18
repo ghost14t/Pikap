@@ -12,6 +12,7 @@
     <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
     <img src="https://img.shields.io/badge/UI-PySide6%20%2F%20Qt6-41CD52?style=for-the-badge&logo=qt&logoColor=white" alt="PySide6" />
     <img src="https://img.shields.io/badge/Tests-26%2F26%20Passing-10B981?style=for-the-badge" alt="Tests" />
+    <img src="https://img.shields.io/badge/License-GPLv3-FF4D5E?style=for-the-badge" alt="License GPLv3" />
   </p>
 </div>
 
@@ -37,7 +38,7 @@
     </td>
     <td align="center" width="50%">
       <img src="docs/screenshots/light_settings.png" alt="Light Theme & Settings" />
-      <br /><sub><b>Light (Apple Music) Theme & Settings</b> — Dynamic accent colors, animated backgrounds, and TR/EN i18n</sub>
+      <br /><sub><b>Light Theme & Settings</b> — Dynamic accent colors, animated backgrounds, and TR/EN i18n</sub>
     </td>
   </tr>
 </table>
@@ -48,8 +49,8 @@
 
 ### Hi-Fi Audio Engine & Studio DSP (`player.py` & `ambience_synth.py`)
 - **Dual-Deck True Crossfade & Gapless Playback:** 10s pre-buffered gapless transitions, real overlapping `0–12s` crossfade, `30 ms` anti-pop start, and `120 ms` soft pause/resume fade.
-- **Spotify Punch 3-Band DSP & True-Peak Limiter:** 10-band PreEQ, 3-band multiband compressor (`20–220 Hz`, `220–3600 Hz`, `3.6–20 kHz`), `-2.0 dB` digital headroom, `alimiter` brickwall clipping protection, Karaoke Vocal Remover (`-10.5 dB`), Skip Silence, and Spatial Virtualizer.
-- **DJ Mix & Tone Studio:** Live Bass / Vocal / Treble sliders, quick presets (`Spotify Punch`, `Apple Hi-Fi`, `Club Bass`, `Night Acoustic`, `Vocal Focus`), Tempo control (`0.75x – 1.35x`), and BPM Smart Automix.
+- **3-Band Studio Punch DSP & True-Peak Limiter:** 10-band PreEQ, 3-band multiband compressor (`20–220 Hz`, `220–3600 Hz`, `3.6–20 kHz`), `-2.0 dB` digital headroom, `alimiter` brickwall clipping protection, Karaoke Vocal Remover (`-10.5 dB`), Skip Silence, and Spatial Virtualizer.
+- **DJ Mix & Tone Studio:** Live Bass / Vocal / Treble sliders, quick audio presets, Tempo control (`0.75x – 1.35x`), and BPM Smart Automix.
 - **Zero-File Real-Time PCM Ambience Synthesizer:** Synthesizes **Analog Vinyl Crackle** and **Soft Rain** (3-pole pink noise) on the fly with zero external audio assets.
 - **Per-Track Intro/Outro Trim, A–B Loop, Private Session, Per-Device Audio Profiles, Cold-Start Resume (up to 200 queue tracks)** and **Live Sleep Timer Pill (`+10m` / `×`)**.
 
@@ -60,9 +61,9 @@
 - **Playlist Follow & Sync:** Follow Spotify (`intl-*` / `spotify:playlist:` URIs) and YouTube playlists and download only newly added tracks on sync.
 
 ### Modern UI, Library & Synced Lyrics (`ui/`)
-- **Dark Graphite & Light (Apple Music) Themes:** Full dark/light/system (`Auto`) theming, dynamic cover-art accent extraction, 0 ms startup theme preload, and HiDPI / refresh-rate display optimization.
+- **Dark Graphite & Clean Light Themes:** Full dark/light/system (`Auto`) theming, dynamic cover-art accent extraction, 0 ms startup theme preload, and HiDPI / refresh-rate display optimization.
 - **Customizable Home Screen:** Toggle and rename all 8 Home sections, plus up to 4 Pinned Playlists with automatic 2×2 collage artwork.
-- **Power Library Tools:** Spotify-style `EditDetailsDialog` (square cropper, undo, mutagen UTF-8/CP1254 tagging), One-Click Metadata & Cover Auto-Enricher, Natural Language Command Search (`"play my favorites"`, `"90s"`, `"chill rock"`), JSON & `.m3u8` backup/restore.
+- **Power Library Tools:** Modern `EditDetailsDialog` (square cropper, undo, mutagen UTF-8/CP1254 tagging), One-Click Metadata & Cover Auto-Enricher, Natural Language Command Search (`"play my favorites"`, `"90s"`, `"chill rock"`), JSON & `.m3u8` backup/restore.
 - **Enhanced LRC & Lyric Share Card:** Word-level `<mm:ss.xx>` karaoke, UTF-8 BOM + CP1254 encoding repair, `±ms` lyric sync offset, and high-resolution lyric story share cards.
 
 ### Pikap Jam & Hardened Wi-Fi Remote (`remote_server.py`)
@@ -102,5 +103,7 @@ pyinstaller --noconfirm Pikap.spec
 
 ---
 
-## License
-Built for personal and open-source use.
+## License & Legal Disclaimer
+- **License:** Licensed under the [GNU General Public License v3.0 (GPL-3.0)](LICENSE). Third-party open-source dependencies (`PySide6` — LGPLv3, `mutagen` — GPLv2, `FFmpeg` — LGPL/GPL, `yt-dlp` — Unlicense) remain subject to their respective licenses.
+- **Copyright & Usage Responsibility:** Pikap is a non-commercial, personal and educational local music player project. Optional online lookup/download tools are intended solely for royalty-free, Creative Commons, or user-authorized content. Users are solely responsible for complying with applicable copyright laws and third-party Terms of Service.
+- **Trademarks:** This project is not affiliated with, endorsed by, or associated with Spotify AB, Apple Inc., Google LLC / YouTube, or Genius. All trademarks belong to their respective owners.
