@@ -2,6 +2,9 @@
   <img src="pikap_logo.png" alt="Pikap Logo" width="120" />
   <h1>Pikap — Hi-Fi Masaüstü Müzik Çalar & Stüdyo DSP</h1>
   <p>
+    <strong>Türkçe</strong> · <a href="README.en.md">English</a>
+  </p>
+  <p>
     <strong>Çekirdeği %100 çevrim dışı çalışan, çift oynatıcılı gerçek Crossfade & Gapless motoru, Stüdyo DSP, 4-Motorlu Şarkı Tanıma ve Pikap Jam Wi-Fi Kumandası sunan modern Windows müzik çaları.</strong>
   </p>
   <p>
